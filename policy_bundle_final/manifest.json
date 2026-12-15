@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "source_checkpoint_sha256": "63eaa16a077aa4af78acdc86b7eabe9914325a4565d1cae708aecf58c511d0a9",
+  "policy_sha256": "4ebb464cca0df0c444820d7c481790d4d969fc52c6351b98addbef0cc79dce2d",
+  "source_model_sha256": "4aa8d5cbc1fe69ee3739af3e318c4bb02fe983c26c3304bbd33e7a7a0ef03ed9",
+  "reference_sha256": "448e1bb459042bd601d7ef433ad932daa17b35eb4ba3136a4ae8a1aa528bf1ac",
+  "reference_kind": "synthetic_multi_frame_cpu_inference_not_flight",
+  "frames": 24,
+  "seed": 1337,
+  "state_dim": 10,
+  "action_dim": 6,
+  "hidden_dim": 192,
+  "depth_width": 64,
+  "depth_height": 48,
+  "depth_unit": "metre_optical_axis",
+  "depth_clamp": [
+    0.3,
+    24.0
+  ],
+  "fov_x_half_tan": 0.82,
+  "camera_elevation_deg": 10,
+  "dt": 0.06666666666666667,
+  "margin": 0.2,
+  "vmax": 2.0,
+  "preprocessing": "3/clamp(depth,0.3,24)-0.6 then max_pool2d(4,4); no noise",
+  "zero_goal_rule": "target velocity zero when target distance <= 1e-8",
+  "torch_version": "2.7.1+cu128",
+  "numpy_version": "2.4.6"
+}
